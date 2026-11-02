@@ -1883,15 +1883,15 @@
  "incident_sources": {
   "cook_county": {
    "ok": true,
-   "latest": "2026-10-26"
+   "latest": "2026-11-01"
   },
   "santa_clara_county": {
    "ok": true,
-   "latest": "2026-10-25"
+   "latest": "2026-11-01"
   },
   "orange_fl": {
    "ok": true,
-   "latest": "2026-10-25"
+   "latest": "2026-10-31"
   },
   "san_diego": {
    "ok": true,
@@ -1899,7 +1899,7 @@
   },
   "sacramento": {
    "ok": true,
-   "latest": "2026-10-26"
+   "latest": "2026-11-02"
   },
   "allegheny": {
    "ok": true,
@@ -1927,7 +1927,7 @@
   },
   "other_accidents": {
    "ok": true,
-   "latest": "2026-10-08"
+   "latest": "2026-10-17"
   },
   "mass_shootings": {
    "ok": true,
@@ -1943,7 +1943,7 @@
   },
   "philly_homicides": {
    "ok": true,
-   "latest": "2026-10-24"
+   "latest": "2026-10-28"
   },
   "lapd_homicides": {
    "ok": true,
@@ -1955,11 +1955,11 @@
   },
   "charlotte_homicides": {
    "ok": true,
-   "latest": "2026-10-24"
+   "latest": "2026-10-25"
   },
   "atlanta_homicides": {
    "ok": true,
-   "latest": "2026-10-17"
+   "latest": "2026-11-01"
   },
   "denver_homicides": {
    "ok": true,
@@ -1983,7 +1983,7 @@
   },
   "fra_crossings": {
    "ok": true,
-   "latest": "2026-07-29"
+   "latest": "2026-08-28"
   },
   "phmsa_pipeline": {
    "ok": true,
@@ -2003,7 +2003,7 @@
   },
   "detroit_homicides": {
    "ok": true,
-   "latest": "2026-10-23"
+   "latest": "2026-10-31"
   }
  }
 }
