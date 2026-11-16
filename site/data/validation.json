@@ -1883,15 +1883,15 @@
  "incident_sources": {
   "cook_county": {
    "ok": true,
-   "latest": "2026-11-01"
+   "latest": "2026-11-16"
   },
   "santa_clara_county": {
    "ok": true,
-   "latest": "2026-11-01"
+   "latest": "2026-11-15"
   },
   "orange_fl": {
    "ok": true,
-   "latest": "2026-10-31"
+   "latest": "2026-11-14"
   },
   "san_diego": {
    "ok": true,
@@ -1899,7 +1899,7 @@
   },
   "sacramento": {
    "ok": true,
-   "latest": "2026-11-02"
+   "latest": "2026-11-11"
   },
   "allegheny": {
    "ok": true,
@@ -1927,7 +1927,7 @@
   },
   "other_accidents": {
    "ok": true,
-   "latest": "2026-10-17"
+   "latest": "2026-10-23"
   },
   "mass_shootings": {
    "ok": true,
@@ -1943,7 +1943,7 @@
   },
   "philly_homicides": {
    "ok": true,
-   "latest": "2026-10-28"
+   "latest": "2026-11-05"
   },
   "lapd_homicides": {
    "ok": true,
@@ -1955,19 +1955,19 @@
   },
   "charlotte_homicides": {
    "ok": true,
-   "latest": "2026-10-25"
+   "latest": "2026-11-08"
   },
   "atlanta_homicides": {
    "ok": true,
-   "latest": "2026-11-01"
+   "latest": "2026-11-14"
   },
   "denver_homicides": {
    "ok": true,
-   "latest": "2026-10-20"
+   "latest": "2026-10-31"
   },
   "kansas_city_homicides": {
    "ok": true,
-   "latest": "2026-10-22"
+   "latest": "2026-11-13"
   },
   "ntsb_aviation": {
    "ok": true,
@@ -2003,7 +2003,7 @@
   },
   "detroit_homicides": {
    "ok": true,
-   "latest": "2026-10-31"
+   "latest": "2026-11-14"
   }
  }
 }
