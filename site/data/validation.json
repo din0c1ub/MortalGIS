@@ -1883,15 +1883,15 @@
  "incident_sources": {
   "cook_county": {
    "ok": true,
-   "latest": "2026-11-23"
+   "latest": "2026-11-26"
   },
   "santa_clara_county": {
    "ok": true,
-   "latest": "2026-11-22"
+   "latest": "2026-11-29"
   },
   "orange_fl": {
    "ok": true,
-   "latest": "2026-11-22"
+   "latest": "2026-11-29"
   },
   "san_diego": {
    "ok": true,
@@ -1899,7 +1899,7 @@
   },
   "sacramento": {
    "ok": true,
-   "latest": "2026-11-18"
+   "latest": "2026-11-30"
   },
   "allegheny": {
    "ok": true,
@@ -1955,11 +1955,11 @@
   },
   "charlotte_homicides": {
    "ok": true,
-   "latest": "2026-11-18"
+   "latest": "2026-11-25"
   },
   "atlanta_homicides": {
    "ok": true,
-   "latest": "2026-11-17"
+   "latest": "2026-11-24"
   },
   "denver_homicides": {
    "ok": true,
@@ -1967,7 +1967,7 @@
   },
   "kansas_city_homicides": {
    "ok": true,
-   "latest": "2026-11-22"
+   "latest": "2026-11-26"
   },
   "ntsb_aviation": {
    "ok": true,
@@ -1983,7 +1983,7 @@
   },
   "fra_crossings": {
    "ok": true,
-   "latest": "2026-08-28"
+   "latest": "2026-09-29"
   },
   "phmsa_pipeline": {
    "ok": true,
@@ -2002,8 +2002,8 @@
    "latest": "2024"
   },
   "detroit_homicides": {
-   "ok": true,
-   "latest": "2026-11-21"
+   "ok": false,
+   "error": "{'code': 400, 'message': 'Cannot perform query. Invalid query parameters.', 'details': ['Unable to perform query. Please check your parameters.']}"
   }
  }
 }

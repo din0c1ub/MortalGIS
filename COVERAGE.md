@@ -1,13 +1,16 @@
 # MortalGIS data coverage
 
-Generated 2026-11-23 21:35 UTC by `pipeline/coverage.py` from `pipeline/sources.yml` and the built data. Don't edit by hand.
+Generated 2026-11-30 22:48 UTC by `pipeline/coverage.py` from `pipeline/sources.yml` and the built data. Don't edit by hand.
 
 ## Needs attention
 
+- **san_diego_me**: newest data is 122 days old for a monthly source
 - **allegheny_me**: the last build could not refresh this layer (kept the previous file)
 - **cincinnati_homicides**: the last build could not refresh this layer (kept the previous file)
-- **cuyahoga_me**: newest data is 145 days old for a monthly source
-- **fra_crossings**: newest data is 87 days old for a weekly source
+- **detroit_homicides**: the last build could not refresh this layer (kept the previous file)
+- **pima_ome**: newest data is 125 days old for a monthly source
+- **cuyahoga_me**: newest data is 152 days old for a monthly source
+- **fra_crossings**: newest data is 62 days old for a weekly source
 
 ## County measures
 
@@ -85,11 +88,11 @@ Hidden = share of counties whose count is 1–9 and therefore not published (CDC
 | [CDC occurrence vs residence county tables](https://data.cdc.gov/) (`cdc_occ_res`) | api | yearly | – | – |
 | [SEER county population estimates 1969-2024](https://seer.cancer.gov/popdata/) (`seer_pop`) | download | yearly | – | – |
 | [Census county boundaries (us-atlas TopoJSON) and Gazetteer places/ZCTAs](https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html) (`geo`) | download | yearly | – | – |
-| [Cook County Medical Examiner case archive](https://datacatalog.cookcountyil.gov/d/cjeq-bs86) (`cook_me`) | api | weekly | 2026-11-23 | – |
-| [Santa Clara County Medical Examiner-Coroner cases](https://data.sccgov.org/d/s3fb-yrjp) (`santa_clara_me`) | api | weekly | 2026-11-22 | – |
-| [District Nine Medical Examiner (Orange & Osceola, FL)](https://services1.arcgis.com/0U8EQ1FrumPeIqDb/arcgis/rest/services/Cases_DeathAddress/FeatureServer/0) (`orange_fl_me`) | api | weekly | 2026-11-22 | – |
+| [Cook County Medical Examiner case archive](https://datacatalog.cookcountyil.gov/d/cjeq-bs86) (`cook_me`) | api | weekly | 2026-11-26 | – |
+| [Santa Clara County Medical Examiner-Coroner cases](https://data.sccgov.org/d/s3fb-yrjp) (`santa_clara_me`) | api | weekly | 2026-11-29 | – |
+| [District Nine Medical Examiner (Orange & Osceola, FL)](https://services1.arcgis.com/0U8EQ1FrumPeIqDb/arcgis/rest/services/Cases_DeathAddress/FeatureServer/0) (`orange_fl_me`) | api | weekly | 2026-11-29 | – |
 | [San Diego County Medical Examiner deaths by ZIP](https://data.sandiegocounty.gov/d/jkvb-n4p7) (`san_diego_me`) | api | monthly | 2026-07-31 | – |
-| [Sacramento County Coroner cases by ZIP](https://data.saccounty.gov/) (`sacramento_coroner`) | api | weekly | 2026-11-18 | – |
+| [Sacramento County Coroner cases by ZIP](https://data.saccounty.gov/) (`sacramento_coroner`) | api | weekly | 2026-11-30 | – |
 | [Allegheny County fatal accidental overdoses](https://data.wprdc.org/dataset/allegheny-county-fatal-accidental-overdoses) (`allegheny_me`) | api | monthly | 2026-08-03 | – |
 | [Connecticut accidental drug-related deaths](https://data.ct.gov/d/rybz-nyjw) (`ct_ocme`) | api | yearly | 2024-12-31 | – |
 | [Fatal Encounters (2000-2012) + Mapping Police Violence (2013-)](https://mappingpoliceviolence.org/methodology) (`police_killings`) | browser | monthly | 2026-09-23 | – |
@@ -98,8 +101,8 @@ Hidden = share of counties whose count is 1–9 and therefore not published (CDC
 | [Chicago homicides (CPD), before 2014](https://data.cityofchicago.org/d/gumc-mgzr) (`chicago_homicides`) | api | static | 2013-12-31 | – |
 | [Los Angeles Police Department criminal homicide, 2010-2023](https://data.lacity.org/d/2nrs-mtv8) (`lapd_homicides`) | api | static | 2023-12-30 | – |
 | [Cincinnati Police murders, 2011-](https://data.cincinnati-oh.gov/d/k59e-2pvf) (`cincinnati_homicides`) | api | weekly | 2026-09-30 | – |
-| [Charlotte-Mecklenburg Police homicide victims, 2015-](https://gis.charlottenc.gov/arcgis/rest/services/ODP/CMPD_Homicide/MapServer/0) (`charlotte_homicides`) | api | weekly | 2026-11-18 | – |
-| [Atlanta Police Department homicides, 1997-](https://opendata.atlantapd.org/) (`atlanta_homicides`) | api | weekly | 2026-11-17 | – |
+| [Charlotte-Mecklenburg Police homicide victims, 2015-](https://gis.charlottenc.gov/arcgis/rest/services/ODP/CMPD_Homicide/MapServer/0) (`charlotte_homicides`) | api | weekly | 2026-11-25 | – |
+| [Atlanta Police Department homicides, 1997-](https://opendata.atlantapd.org/) (`atlanta_homicides`) | api | weekly | 2026-11-24 | – |
 | [Denver Police murders, 2021-](https://www.denvergov.org/opendata/dataset/city-and-county-of-denver-crime) (`denver_homicides`) | api | weekly | 2026-11-19 | – |
 | [NYPD shooting incidents (murders)](https://data.cityofnewyork.us/d/833y-fsy8) (`nyc_homicides`) | api | yearly | 2024-12-30 | – |
 | [Philadelphia fatal shooting victims](https://opendataphilly.org/datasets/shooting-victims/) (`philly_homicides`) | api | weekly | 2026-11-19 | – |
@@ -141,8 +144,8 @@ Hidden = share of counties whose count is 1–9 and therefore not published (CDC
 | [NTSB aviation accident database, US events with deaths aboard or on the ground, 1982 on](https://data.ntsb.gov/avdata) (`ntsb_aviation`) | snapshot: data_manual/points/ntsb_fatal_events.csv, trimmed by hand with pipeline/trim_ntsb.py from avall.zip (2008 on) and Pre2008.zip (1982-2007), Microsoft Access files read with mdbtools; both downloaded 2026-10-15 with the owner's yes (sources/ntsb/) | manual | 2026-09-01 | – |
 | [PHMSA pipeline incidents and accidents with deaths (gas distribution, gas transmission and gathering, hazardous liquid, LNG), 1968 on](https://www.phmsa.dot.gov/data-and-statistics/pipeline/distribution-transmission-gathering-lng-and-liquid-accident-and-incident-data) (`phmsa_pipeline`) | 14 zip files (13 incident sets plus Type R regulated gas gathering, May 2022 on) saved by the owner in a browser on 2026-10-15 (the site answers scripts with 403); sources/phmsa/, SHA-256 in SOURCES.tsv; trimmed by pipeline/trim_phmsa.py into data_manual/points/phmsa_pipeline_deaths.csv | manual | 2026-05-01 | – |
 | [IOM Missing Migrants Project, deaths recorded in the United States (mostly the US-Mexico border), 2014 on](https://missingmigrants.iom.int/downloads) (`iom_missing_migrants`) | snapshot: data_manual/points/iom_us_deaths.csv, trimmed by hand with pipeline/trim_iom.py from the workbook saved in the owner's Chrome (the site refuses scripted downloads) | manual | 2026-09-01 | – |
-| [FRA highway-rail grade crossing deaths (Form 57), placed at the crossing (Form 71 inventory), 1975 on](https://data.transportation.gov/d/7wn6-i5b9) (`fra_crossings`) | api | weekly | 2026-08-28 | – |
-| [Kansas City, Missouri Police Department homicide incidents, 2015 on](https://data.kcmo.org/) (`kansas_city_homicides`) | api | weekly | 2026-11-22 | – |
+| [FRA highway-rail grade crossing deaths (Form 57), placed at the crossing (Form 71 inventory), 1975 on](https://data.transportation.gov/d/7wn6-i5b9) (`fra_crossings`) | api | weekly | 2026-09-29 | – |
+| [Kansas City, Missouri Police Department homicide incidents, 2015 on](https://data.kcmo.org/) (`kansas_city_homicides`) | api | weekly | 2026-11-26 | – |
 | [Nashville-Davidson County Medical Examiner suspected fatal overdoses by home ZIP, 2018-2023](https://services2.arcgis.com/HdTo6HJqh92wn4D8/arcgis/rest/services/ME_TRIMM/FeatureServer/17) (`nashville_me_overdose_zip`) | api | static | 2023-12-31 | – |
 | [CMS COVID-19 Nursing Home public file, Connecticut subset, resident deaths by facility (COVID-19 and all causes), 2020-2024](https://data.ct.gov/d/w8wc-65i5) (`cms_nh_covid`) | snapshot: data_manual/points/cms_nh_ct.csv, trimmed by hand with pipeline/trim_cms_nh_ct.py (the file is final; the national file is no longer on data.cms.gov) | manual | 2024-12-31 | – |
 | [WONDER UCD 1999-2018, county x 5-year totals](https://wonder.cdc.gov/ucd-icd10.html) (`wonder_ucd_5yr`) | wonder-manual | static | 2014-2018 | 2026-10-07 |
