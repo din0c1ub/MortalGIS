@@ -14,8 +14,8 @@ jobs:
     env:
       HF_TOKEN: ${{ secrets.MF_MORTAL_TOKEN || secrets.HF_TOKEN }}  # MF_MORTAL_TOKEN: fine-grained, write access to the Space only
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with: { python-version: '3.12' }
 
       - name: Check the WONDER importer
@@ -49,11 +49,19 @@ jobs:
         env:
           HF_SPACE: ${{ vars.HF_SPACE || 'dinoclub/mortal-gis' }}
         run: |
-          pip install -q huggingface_hub
+          pip install -q "huggingface_hub==2.4.0"
           python - <<'PY'
-          import os
+          import os, sys
           from huggingface_hub import HfApi
           api = HfApi(token=os.environ["HF_TOKEN"])
+          try:
+              who = api.whoami()
+              print("Deploying as", who.get("name"))
+          except Exception as e:
+              print("::error title=Hugging Face token rejected::The Space token (MF_MORTAL_TOKEN or HF_TOKEN) "
+                    "was refused. Make a new fine-grained write token for the Space and update the GitHub secret. "
+                    f"Details: {e}")
+              sys.exit(1)
           api.upload_folder(repo_id=os.environ["HF_SPACE"], repo_type="space", folder_path="site",
                             commit_message="Weekly data refresh", delete_patterns=["assets/*", "server.cjs*"])
           PY
